@@ -1,6 +1,6 @@
 # Claude Skills
 
-Skills I've built for Claude that turn repeat work into one-line requests. Each one is generic: add it to Claude, fill in its "Make it yours" settings and it adapts to you.
+A library of AI-enabled workflows that turn hours of repeat work into minutes. Built as Claude skills, each one is free to use and adapts to your settings
 
 | Skill | What it does | You give it | You get |
 |---|---|---|---|
