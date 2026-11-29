@@ -1,6 +1,6 @@
 ---
 name: scroll-story
-description: Build a scroll-driven data story for a website (a sticky canvas that grows from a real start figure to a real end figure while short cards tell why), and export it as a GIF for a deck. Use for scroll animations, scrollytelling, animated case-study openers or "make it a GIF for my slides".
+description: Build a varied, scroll-driven data story for a website (a sticky canvas that grows from a real start figure to a real end figure while short cards tell why), and export it as a GIF for a deck. Use for scroll animations, scrollytelling, animated case-study openers or "make it a GIF for my slides".
 ---
 
 # Scroll story
@@ -35,21 +35,55 @@ Get these from the person's own material, never from memory.
 
 Write in the person's voice. When they led the work, the cards say "I". When a team did, they say "we".
 
-### 2. Choose the visual metaphor
+### 2. Choose the form from the data
 
-The default is a crowd of small people filling a field, which fits user or customer growth. Change the mark when the subject calls for it.
+Never default to one look. Read the data first, ask what it proves, then pick the form that shows that proof best. Offer the person two or three options, each as one line ("Funnel drain: 1,000 sign-ups fall away stage by stage, and the 20% we saved stays lit"), and build the one they pick. Never use the same form twice on one page.
 
-- Growth in users or customers: people (default).
-- Money or volume: coins or stacked bars.
-- Time saved: two lanes racing, with the faster one finishing early.
-- A shift in approach: figures moving along an axis from one label to another ("Top-down" to "Citizen-centred").
-- An award or milestone: an object assembling from parts, revealed at the end.
+**A count that changes**
+- **Unit crowd.** Small people or icons fill a field from the start figure to the end figure. Users, customers, members.
+- **Unit regroup.** The same units split into groups, then re-sort by a second trait. Segments, cohorts, who goes where. R2D3's visual introduction to machine learning sorts homes down a decision tree this way.
+- **Funnel drain.** Units fall away at each stage while the survivors stay lit. Drop-off, conversion, retention.
 
-Keep one accent colour for "new" and one muted colour for "settled". Never use a row of plain dots as decoration.
+**A value over time**
+- **Self-drawing line.** The line extends with the scroll, and a note pins to the moment each event happened. Bloomberg's "What's Really Warming the World?" adds one line per step.
+- **Growing bars.** One bar per period grows in turn, with the final one in the accent colour. Cost, revenue, price.
+- **Timeline with gates.** Milestones light up in order, and each gate names the proof that unlocks the next.
+
+**A size or a comparison**
+- **Scale zoom.** Open on the small, true figure, then zoom out until the larger or claimed figure fills the screen. Market sizing, a claim against reality.
+- **Area to scale.** Circles or squares side by side, sized by value, with labels inside each shape.
+- **Threshold cross.** A bar or line grows past a limit line, and the overshoot turns the accent colour. Payback against product life, spend against budget.
+
+**How a number is built**
+- **Waterfall.** Each driver adds or subtracts a block until the total stands. Unit economics, revenue bridges.
+- **Equation build.** Each term slides in and multiplies into the answer (practitioners × price = market).
+
+**A process or a change in approach**
+- **Two-lane race.** The old way and the new way run side by side, and the new one finishes early. Time saved.
+- **Before and after wipe.** One state wipes into the other as the reader scrolls. A redesign, a workflow change.
+- **Axis shift.** Units drift along a spectrum between two labels ("Top-down" to "Citizen-centred").
+- **Path flow.** Units travel a route through steps and take different branches. Journeys, onboarding by segment.
+
+**A place**
+- **Map fly-to.** The view moves region by region while figures stack on each place.
+
+**A reveal**
+- **Assembly.** An object builds from its parts and is revealed whole at the end. An award, a product, a system.
+- **Big type.** Words or numbers scale, swap and stack with no chart at all. It works well between two chart steps as a breather.
+
+**Layout of the scroll**
+- **Overlay cards.** Cards scroll over a full-screen stage. This is the template's default.
+- **Side by side.** The graphic is sticky on one side and steps scroll on the other. It suits dense charts.
+- **Stepper.** Buttons or taps move between steps. It suits mobile and decks, where scrolling isn't natural.
+
+For more patterns, The Pudding's process notes on [scrollytelling with sticky elements](https://pudding.cool/process/scrollytelling-sticky/) and [six scrollytelling libraries](https://pudding.cool/process/how-to-implement-scrollytelling) are good starting points.
+
+Keep one accent colour for "new" or "what matters" and one muted colour for the rest. Never use a row of plain dots as decoration.
 
 ### 3. Build it
 
-- Copy `template.html`. For React or Next.js, port the script into a component with `useEffect`, keep the same classes, and import the CSS.
+- Copy `template.html`. Its scaffolding (sticky stage, scroll progress, cards, reduced motion, capture mode) works for every form above. Only the `draw` function changes: it takes progress from 0 to 1 and paints that moment. Use canvas for hundreds of units and SVG for charts with labels.
+- For React or Next.js, port the script into a component with `useEffect`, keep the same classes, and import the CSS.
 - Keep these behaviours, as they make the pattern work:
   - The stage is `position: sticky; height: 100svh`, and the cards scroll over it in a `margin-top: -100svh` column.
   - Progress is the section's scroll position from 0 to 1. Growth eases with `p^1.6`, which lands most change late, where the story pays off.
