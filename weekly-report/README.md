@@ -1,10 +1,10 @@
-# category-summary
+# weekly-report
 
 Turn a category or market specialist's rough weekly notes into a polished one-page leadership report (`.docx`). You share what you saw this week; Claude works out the structure, the insights and the formatting.
 
 ## Use it
 
-Ask Claude: "help me with my weekly report" or `/category-summary`.
+Ask Claude: "help me with my weekly report" or `/weekly-report`.
 
 Claude asks three short questions:
 

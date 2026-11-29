@@ -1,13 +1,13 @@
 ---
-name: category-summary
+name: weekly-report
 description: >
   Turns a category or market specialist's rough weekly notes into a polished one-page
-  leadership report (.docx). Use whenever someone mentions a weekly report, category summary,
+  leadership report (.docx). Use whenever someone mentions a weekly report, weekly summary, category summary,
   category performance update, market update for leadership, or says "help me with my weekly
   report" or "write up this week's category summary."
 ---
 
-# Category Summary
+# Weekly Report
 
 Turn a specialist's raw weekly observations into a leadership-ready one-page `.docx` report.
 The specialist shares notes. You produce the structure, the insights and the formatting.
