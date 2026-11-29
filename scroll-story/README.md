@@ -23,6 +23,4 @@ Edit the tokens at the top of `template.html`: `--bg`, `--ink`, `--muted`, `--do
 
 - To export a GIF: Node, Playwright with Chromium, and ffmpeg.
 
-## Try it
 
-Ask Claude: "Turn my Selar onboarding results into a scroll story for my case study, and give me a GIF for my deck."
