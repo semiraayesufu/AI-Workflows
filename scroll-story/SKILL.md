@@ -67,6 +67,9 @@ Never default to one look. Read the data first, ask what it proves, then pick th
 **A place**
 - **Map fly-to.** The view moves region by region while figures stack on each place.
 
+**A whole case in one object**
+- **Morphing units.** One fixed set of squares carries the whole story. It fills a tilted grid for the claim, dims to show what is unproven, then regroups into labelled stacks for each figure (a threshold, a price, a ramp, the money going in). The reader watches the same material become each new chart, so every step reads as a consequence of the last. After [visualrambling.space](https://visualrambling.space/), whose stories morph a single image into pixels, a 3D grid and bars. It suits a case-study opener that walks from the question to the call.
+
 **A reveal**
 - **Assembly.** An object builds from its parts and is revealed whole at the end. An award, a product, a system.
 - **Big type.** Words or numbers scale, swap and stack with no chart at all. It works well between two chart steps as a breather.
@@ -75,8 +78,9 @@ Never default to one look. Read the data first, ask what it proves, then pick th
 - **Overlay cards.** Cards scroll over a full-screen stage. This is the template's default.
 - **Side by side.** The graphic is sticky on one side and steps scroll on the other. It suits dense charts.
 - **Stepper.** Buttons or taps move between steps. It suits mobile and decks, where scrolling isn't natural.
+- **Full-bleed with caption chips.** The stage breaks out to the full screen width, each step is one short sentence set as a highlighted chip (text on a solid ink box), and a row of tick marks shows progress. Key figures in the chip take the accent colour as a background. This is the visualrambling.space look.
 
-For more patterns, The Pudding's process notes on [scrollytelling with sticky elements](https://pudding.cool/process/scrollytelling-sticky/) and [six scrollytelling libraries](https://pudding.cool/process/how-to-implement-scrollytelling) are good starting points.
+For more patterns, [visualrambling.space](https://visualrambling.space/) shows how far object constancy and camera moves can carry a story, and The Pudding's process notes on [scrollytelling with sticky elements](https://pudding.cool/process/scrollytelling-sticky/) and [six scrollytelling libraries](https://pudding.cool/process/how-to-implement-scrollytelling) are good starting points.
 
 Keep one accent colour for "new" or "what matters" and one muted colour for the rest. Never use a row of plain dots as decoration.
 
