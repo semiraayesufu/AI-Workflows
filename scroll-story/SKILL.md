@@ -70,6 +70,12 @@ Never default to one look. Read the data first, ask what it proves, then pick th
 **A verdict built from evidence**
 - **Committee scorecard, zoom in then file.** The way a strategy team walks an investment committee through a diligence. A table of the committee's questions builds row by row, with what was pitched against what was found, both drawn to the same scale, and a verdict stamp. Each question first opens as its own large chart with a different animation (a square collapsing to scale, a bar draining, reasons re-sorting, a bar running past a limit, seats lighting up then going grey), then shrinks into its row as the reader scrolls on. The call lands under the finished table. It suits any recommendation, from a pass on a deal to a go or no-go on a launch.
 
+**The subject as the chart**
+- **Draw it as the thing itself.** When the subject is physical, draw every chart as that object, but keep each scene a readable chart. For an asphalt patent, the road appears in perspective with ruts and cracks, the untested lane is a dashed outline, road life is two strips of road of different lengths, revenue is one strip of road per year, and the staged investment is three checkpoints whose gate arms lift only when the stage before succeeds. Keep plain bars where the object adds nothing, such as a price comparison.
+
+**Keep the caption clear of the chart**
+- When the chart fills the stage, pin the caption under it inside the stage and swap it per step, instead of letting cards scroll over the chart.
+
 **Techniques from visualrambling.space**
 
 Damar's stories at [visualrambling.space](https://visualrambling.space/) each carry a whole explanation with one device. Every one is worth borrowing.
