@@ -1,6 +1,6 @@
 # deck
 
-Build, restructure or review slide decks that lead with the answer, use action titles, source every number and look deliberately designed.
+Build, restructure or review slide decks with the Minto Pyramid Principle. The answer comes first, action titles carry the argument, every number is sourced and the design looks deliberate.
 
 ## Use it
 
