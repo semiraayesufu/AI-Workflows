@@ -67,8 +67,19 @@ Never default to one look. Read the data first, ask what it proves, then pick th
 **A place**
 - **Map fly-to.** The view moves region by region while figures stack on each place.
 
-**A whole case in one object**
-- **Morphing units.** One fixed set of squares carries the whole story. It fills a tilted grid for the claim, dims to show what is unproven, then regroups into labelled stacks for each figure (a threshold, a price, a ramp, the money going in). The reader watches the same material become each new chart, so every step reads as a consequence of the last. After [visualrambling.space](https://visualrambling.space/), whose stories morph a single image into pixels, a 3D grid and bars. It suits a case-study opener that walks from the question to the call.
+**Techniques from visualrambling.space**
+
+Damar's stories at [visualrambling.space](https://visualrambling.space/) each carry a whole explanation with one device. Every one is worth borrowing.
+- **Morphing units** (Image Upscaling). One fixed set of squares carries the whole story. A photo becomes a pixel grid, the grid tilts into 3D with a value on every tile, and the tiles rise into bars by intensity. For a case, the squares fill a tilted grid for the claim, dim for what is unproven, then regroup into labelled stacks for each figure.
+- **Tracked object on dotted axes** (Moving Objects in 3D). A single object travels dotted x, y and z axes. A tag follows it with its live value, a dotted trail marks where it has been, and a formula chip names the rule behind the move. It suits an investment or a metric that rises, falls back and runs past a limit.
+- **Contour field with a probe** (Distance Fields). Large shapes sit on a textured field whose rings show distance from each shape, and a small probe circle moves around to read values. It suits distance from a target, coverage or reach.
+- **Brightness sort** (Dithering, part 1). Thousands of particles split into two groups by a threshold, then re-form the picture. It suits a cutoff that sorts a population, such as qualified against unqualified leads.
+- **Threshold lines on a tilted floor** (Dithering, part 2). Parallel lines run across an isometric tile floor, and a bar slides along them as the threshold. Several thresholds at once show tiers.
+- **Fly into the network** (Understanding Neural Networks). Nodes connect with weighted lines in two colours, then the camera dives into one node and shows its value tag. It suits how many inputs combine into one decision.
+- **Layered stream** (Tracing the K-Pop Wave). Stacked area bands flow over time, one colour per group, under a title set in highlighted blocks. It suits share over time.
+- **Ranked lists that re-sort** (the Nolan rankings). The same items move between several rankings, so a reader sees who rises and falls.
+
+What they share is a bold flat background colour chosen for each story, one short sentence per step set as a highlighted chip, a row of tick marks for progress, and the camera moving through one continuous scene instead of cutting between charts. Use a different technique for each story on the same site.
 
 **A reveal**
 - **Assembly.** An object builds from its parts and is revealed whole at the end. An award, a product, a system.
