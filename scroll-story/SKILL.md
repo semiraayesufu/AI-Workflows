@@ -67,6 +67,9 @@ Never default to one look. Read the data first, ask what it proves, then pick th
 **A place**
 - **Map fly-to.** The view moves region by region while figures stack on each place.
 
+**A verdict built from evidence**
+- **Committee scorecard, zoom in then file.** The way a strategy team walks an investment committee through a diligence. A table of the committee's questions builds row by row, with what was pitched against what was found, both drawn to the same scale, and a verdict stamp. Each question first opens as its own large chart with a different animation (a square collapsing to scale, a bar draining, reasons re-sorting, a bar running past a limit, seats lighting up then going grey), then shrinks into its row as the reader scrolls on. The call lands under the finished table. It suits any recommendation, from a pass on a deal to a go or no-go on a launch.
+
 **Techniques from visualrambling.space**
 
 Damar's stories at [visualrambling.space](https://visualrambling.space/) each carry a whole explanation with one device. Every one is worth borrowing.
