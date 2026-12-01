@@ -5,6 +5,7 @@ A library of AI-enabled workflows that turn hours of repeat work into minutes. B
 | Skill | What it does | You give it | You get |
 |---|---|---|---|
 | [deck](deck/README.md) | Builds and reviews decks with an answer-first story, action titles and sourced numbers | Your material and the audience | A deck whose titles alone tell the argument, with speaker notes |
+| [editorial-design](editorial-design/README.md) | Gives pages, posters, slides and social graphics a polished editorial look | What you are making, your content and any photos | A type-led design with one accent colour, checked at real size |
 | [scroll-story](scroll-story/README.md) | Builds a scroll-driven data story for a website and exports it as a GIF for slides | Real start and end figures, and what drove the change | A web animation with a text summary, plus a 16:9 GIF |
 | [job-radar](job-radar/README.md) | Sets up a scheduled job search that emails you fresh roles that fit your background | Your resume, target roles, cities, schedule | A short, ranked email of roles posted in the last 7 days |
 | [weekly-report](weekly-report/README.md) | Turns rough weekly notes into a one-page leadership report | A few bullet points on what you saw this week | A formatted `.docx` with a snapshot, takeaways, cited signals and recommendations |
