@@ -67,16 +67,19 @@ Reusable layouts: stat tiles (label, big number, qualifier), numbered reasons (*
 
 ## Design
 
-Pick a register from the audience: **boardroom** (light background, serif or characterful titles, one accent on the answer), **editorial** (big display type, letterspaced labels, generous space) or **playful** (bold caps, bright colour, real photos).
+Pick a register from the audience: **boardroom** (light background, serif or characterful titles, one accent on the answer), **editorial** (big display type, letterspaced labels, generous space) or **playful** (bold caps, bright colour, the user's own photos).
 
 - One accent colour, used to point at the answer.
 - Avoid default geometric fonts, numbers inside circles and fonts with a dotted or slashed zero.
+- Keep every element straight, with no tilted labels, cards or text.
 - One line-icon family, one size. An icon must mean the thing beside it, or the row goes without.
-- Photos go on covers, openers and statement slides, never on data slides. Text over photos sits on a scrim.
+- Photos are optional. Add them only when asked or when a slide clearly needs one. Don't default to stock libraries such as Unsplash. A deck built from type, colour and layout alone is finished.
+- When photos are used, they go on covers, openers and statement slides, never on data slides. Text over photos sits on a scrim.
 - Never insert photos of real named people you don't have rights to. Leave a labelled slot instead.
 
 ## Edits and reviews
 
+- Leave the presenter's name, school and contact details off the cover, closing slide and footers unless asked.
 - Keep approved lines. Change only what was asked, and report edits slide by slide with the new wording quoted.
 - When a change weakens the deck, say why in two sentences, offer an alternative and let the owner decide.
 - For a review, lead with a one-line verdict, then the three highest-impact changes with slide numbers and rewritten examples. Check titles first, numbers second and design last.
